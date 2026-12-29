@@ -12,8 +12,8 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.ui.Modifier
-import com.example.aptiace.navigation.AppNavigation
-import com.example.aptiace.ui.theme.AptiAceTheme
+import com.example.aptiace.core.theme.AptiAceTheme
+import com.example.aptiace.presentation.navigation.AppNavigation
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint

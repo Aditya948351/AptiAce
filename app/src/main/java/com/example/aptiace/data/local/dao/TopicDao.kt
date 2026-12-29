@@ -12,8 +12,8 @@ interface TopicDao {
     @Query("SELECT * FROM topics")
     fun getAllTopics(): Flow<List<TopicEntity>>
 
-    @Query("SELECT * FROM topics WHERE category = :category")
-    fun getTopicsByCategory(category: String): Flow<List<TopicEntity>>
+    @Query("SELECT * FROM topics WHERE categoryId = :categoryId")
+    fun getTopicsByCategory(categoryId: String): Flow<List<TopicEntity>>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertTopics(topics: List<TopicEntity>)

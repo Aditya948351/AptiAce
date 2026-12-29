@@ -1,13 +1,30 @@
 package com.example.aptiace.data.local.entity
 
 import androidx.room.Entity
+import androidx.room.ForeignKey
+import androidx.room.Index
 import androidx.room.PrimaryKey
 
-@Entity(tableName = "topics")
+@Entity(
+    tableName = "topics",
+    foreignKeys = [
+        ForeignKey(
+            entity = CategoryEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["categoryId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("categoryId")]
+)
 data class TopicEntity(
-    @PrimaryKey(autoGenerate = true) val id: Int = 0,
+    @PrimaryKey
+    val id: String,
+    val categoryId: String,
     val title: String,
-    val category: String, // e.g. "Quantitative", "Logical", "Verbal"
-    val isCompleted: Boolean = false,
-    val masteryLevel: Int = 0 // 0 = none, 4 = completed, 5 = gold mastery
+    val description: String,
+    val difficulty: String,
+    val orderIndex: Int,
+    val estimatedTimeMinutes: Int,
+    val updatedAt: Long
 )

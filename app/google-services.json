@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "761262939908",
+    "project_id": "aptimaster-android-prod",
+    "storage_bucket": "aptimaster-android-prod.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:761262939908:android:148a8dce0f5f2b7c19ba51",
+        "android_client_info": {
+          "package_name": "com.example.aptiace"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDkxwM387jP_Gu04_0nYwr8Mj10BqNgk8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
